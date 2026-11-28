@@ -1,0 +1,22 @@
+<Project>
+
+  <PropertyGroup>
+  
+    <RepositoryRoot>$(MSBuildThisFileDirectory)</RepositoryRoot>
+
+    <BaseIntermediateOutputPath>$(RepositoryRoot)build/$(MSBuildProjectName)/</BaseIntermediateOutputPath>
+    <IntermediateOutputPath>$(BaseIntermediateOutputPath)</IntermediateOutputPath>
+
+    <BaseOutputPath>$(RepositoryRoot)bin/</BaseOutputPath>
+    <OutputPath>$(BaseOutputPath)</OutputPath>
+
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <AppendPlatformToOutputPath>false</AppendPlatformToOutputPath>
+    <AppendTargetFrameworkToIntermediateOutputPath>false</AppendTargetFrameworkToIntermediateOutputPath>
+	
+    <UseArtifactsOutput>false</UseArtifactsOutput>
+
+  </PropertyGroup>
+
+</Project>
