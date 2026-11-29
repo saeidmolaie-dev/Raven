@@ -1,7 +1,14 @@
 <Project>
 
   <PropertyGroup>
-  
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <GenerateRuntimeConfigDevFile>false</GenerateRuntimeConfigDevFile>
+	<GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <PropertyGroup> 
     <RepositoryRoot>$(MSBuildThisFileDirectory)</RepositoryRoot>
 
     <BaseIntermediateOutputPath>$(RepositoryRoot)build/$(MSBuildProjectName)/</BaseIntermediateOutputPath>
@@ -16,7 +23,16 @@
     <AppendTargetFrameworkToIntermediateOutputPath>false</AppendTargetFrameworkToIntermediateOutputPath>
 	
     <UseArtifactsOutput>false</UseArtifactsOutput>
+  </PropertyGroup>
+  
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+    <DebugType>embedded</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
 
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
   </PropertyGroup>
 
 </Project>

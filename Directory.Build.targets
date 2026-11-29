@@ -1,0 +1,27 @@
+<Project>
+
+  <PropertyGroup Condition="'$(OutputType)' == 'Exe' Or '$(OutputType)' == 'WinExe'">
+    <PublishSingleFile>true</PublishSingleFile>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <PublishDir>$(MSBuildThisFileDirectory)publish\</PublishDir>
+  </PropertyGroup>
+  
+  <Target Name="KeepDllsOutside" 
+		  AfterTargets="ComputeResolvedFilesToPublishList" 
+		  Condition="'$(PublishSingleFile)' == 'true'">
+    <ItemGroup>
+      <ResolvedFileToPublish Condition="'%(Extension)' == '.dll'">
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      </ResolvedFileToPublish>
+    </ItemGroup>
+  </Target>
+  
+  <Target Name="PublishAfterReleaseBuild" 
+		  AfterTargets="Build"  
+		  Condition="'$(Configuration)' == 'Release' And ('$(OutputType)' == 'Exe' Or '$(OutputType)' == 'WinExe')">
+    <CallTarget Targets="Publish" />
+  </Target>
+  
+</Project>
