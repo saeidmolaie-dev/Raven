@@ -2,6 +2,7 @@
 
   <PropertyGroup Condition="'$(OutputType)' == 'Exe' Or '$(OutputType)' == 'WinExe'">
     <PublishSingleFile>true</PublishSingleFile>
+	<ApplicationIcon>$(MSBuildThisFileDirectory)assets\raven.ico</ApplicationIcon>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)' == 'Release'">

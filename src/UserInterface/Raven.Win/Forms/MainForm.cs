@@ -1,6 +1,6 @@
 namespace Raven.Win;
 
-public partial class MainForm : Form
+public partial class MainForm : BaseForm
 {
 	public MainForm()
 	{
