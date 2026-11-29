@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/UserInterface/">
+    <Project Path="src/UserInterface/Raven.Cli/Raven.Cli.csproj" Id="a29a9f35-3ea9-4d83-8db3-32e60ff62856" />
     <Project Path="src/UserInterface/Raven.WebView/Raven.WebView.csproj" Id="42b385b3-864d-46c8-977c-26d8ef4747e7" />
     <Project Path="src/UserInterface/Raven.Win/Raven.Win.csproj" Id="5020287d-e5f1-4f5c-a8c0-617c52befbdc" />
   </Folder>
