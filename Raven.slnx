@@ -1,6 +1,19 @@
 <Solution>
-  <Folder Name="/UserInterface/">
-    <Project Path="src/UserInterface/Raven.WebView/Raven.WebView.csproj" Id="42b385b3-864d-46c8-977c-26d8ef4747e7" />
-    <Project Path="src/UserInterface/Raven.Win/Raven.Win.csproj" Id="5020287d-e5f1-4f5c-a8c0-617c52befbdc" />
+
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  
+  <Folder Name="/UserInterface/">	
+    <Project Path="src/UserInterface/Raven.Cli/Raven.Cli.vcxproj" Id="338a8de1-a691-418d-9c72-feee02ea7111" />
+	
+    <Project Path="src/UserInterface/Raven.Win/Raven.Win.csproj">
+      <Platform Project="x64" />
+    </Project>
+	
+    <Project Path="src/UserInterface/Raven.WebView/Raven.WebView.csproj">
+      <Platform Project="x64" />
+    </Project>  
   </Folder>
+  
 </Solution>
