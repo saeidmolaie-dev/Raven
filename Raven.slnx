@@ -3,17 +3,22 @@
   <Configurations>
     <Platform Name="x64" />
   </Configurations>
+  <Folder Name="/Core/">
+    <Project Path="src/Core/Raven.Engine.Core/Raven.Engine.Core.vcxproj" Id="2fe6ae6d-5f36-4215-b126-4ba6f9ce434e" />
+    <Project Path="src/Core/Raven.Engine.Primitives/Raven.Engine.Primitives.vcxproj" Id="a066d310-a996-4022-abf0-d1c2ee5d3b2a" />
+  </Folder>
+  <Folder Name="/Memory/">
+    <Project Path="src/Memory/Raven.Engine.Memory/Raven.Engine.Memory.vcxproj" Id="e75f701e-9544-4413-887b-7089cb761108" />
+  </Folder>
   
-  <Folder Name="/UserInterface/">	
+  <Folder Name="/UserInterface/">
     <Project Path="src/UserInterface/Raven.Cli/Raven.Cli.vcxproj" Id="338a8de1-a691-418d-9c72-feee02ea7111" />
-	
+    <Project Path="src/UserInterface/Raven.WebView/Raven.WebView.csproj">
+      <Platform Project="x64" />
+    </Project>
     <Project Path="src/UserInterface/Raven.Win/Raven.Win.csproj">
       <Platform Project="x64" />
     </Project>
-	
-    <Project Path="src/UserInterface/Raven.WebView/Raven.WebView.csproj">
-      <Platform Project="x64" />
-    </Project>  
   </Folder>
   
 </Solution>
