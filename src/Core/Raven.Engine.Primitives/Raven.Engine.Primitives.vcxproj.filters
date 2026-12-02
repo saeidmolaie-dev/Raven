@@ -30,7 +30,7 @@
     <ClInclude Include="System\System.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="System\API.h">
+    <ClInclude Include="Custom\API.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Custom\Custom.h">

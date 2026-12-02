@@ -4,8 +4,6 @@
 #include <cstddef>
 #include <string>
 
-#include "API.h"
-
 namespace Raven::Engine::Primitives
 {
 	using Byte = std::uint8_t;

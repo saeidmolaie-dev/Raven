@@ -16,7 +16,7 @@
     <ClInclude Include="Custom\Custom.h" />
     <ClInclude Include="Custom\Offset\Offset.h" />
     <ClInclude Include="Primitives.h" />
-    <ClInclude Include="System\API.h" />
+    <ClInclude Include="Custom\API.h" />
     <ClInclude Include="System\System.h" />
   </ItemGroup>
   <ItemGroup>

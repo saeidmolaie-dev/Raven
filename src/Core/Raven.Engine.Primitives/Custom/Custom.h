@@ -1,5 +1,7 @@
 #pragma once
 
+#include "API.h"
+
 #include "Architecture.h"
 
 #include "Address/Address.h"
