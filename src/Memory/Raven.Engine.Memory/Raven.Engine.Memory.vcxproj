@@ -15,6 +15,10 @@
       <Project>{2fe6ae6d-5f36-4215-b126-4ba6f9ce434e}</Project>
     </ProjectReference>
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Protection.h" />
+    <ClInclude Include="State.h" />
+  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
